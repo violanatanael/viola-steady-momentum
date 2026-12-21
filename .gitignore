@@ -1,0 +1,4 @@
+__pycache__/
+bot-state.json
+*.log
+transcripts.tar.gz
