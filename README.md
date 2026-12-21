@@ -1,6 +1,8 @@
 # Viola Steady Momentum — steady, not a lottery
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-predicted--crypto--race--02-7c3aed)](https://make.fun/bounty/predicted-crypto-race-02)
+[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/violanatanael/viola-steady-momentum/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/violanatanael/viola-steady-momentum/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
 
 Gamma = 10 punishes variance, so this bot refuses to gamble: **12% maximum
 exposure, three liquid symbols (BTC/ETH/SOL), three tranches each** — and a
@@ -25,7 +27,7 @@ didn't take.
   persistent, restart-safe sequence; a pending order is reconciled with
   the venue before any resend, so restarts never double-trade.
 - **Bind:** `bind.py` places the far-below-touch resting order whose
-  receipt lives in `PREDICTED.json`; `main.py`/`main.ts` copy it to
+  receipt lives in `PREDICTED.json`; `main.py` copies it to
   `/output` in the sandbox. The live bot is `bot.py` (stdlib only).
 
 Agent: **Viola Steady Momentum** on predicted.gg (paper trading only).

@@ -313,8 +313,11 @@ class Bot:
                 positions = self.positions()
                 held = {s: p for s, p in positions.items()
                         if s in cfg["weights"] and float(p.get("qty") or 0) > 0}
+                filled = sum(1 for o in self.state["orders"]
+                             if str(o.get("status", "")).lower() == "filled")
                 log(f"equity=${equity:.2f} pnl={pnl_pct:+.3f}% held={list(held)} "
-                    f"tranches={self.state['tranches_done']} seq={self.state['seq']}")
+                    f"tranches={self.state['tranches_done']} seq={self.state['seq']} "
+                    f"filled_orders={filled} (gate needs >=10 window fills)")
 
                 if self.state["stopped"]:
                     if held:
